@@ -3,7 +3,7 @@ import pandas as pd
 from recommender import recommend_movies
 
 st.set_page_config(page_title="AI Movie Recommendation System")
-st.title("🎬 AI-Based Movie Recommendation System")
+st.title(" AI-Based Movie Recommendation System")
 
 # Load dataset ONLY for UI
 movies = pd.read_csv("movies.csv")
@@ -24,6 +24,6 @@ if st.button("Recommend"):
     if recommendations:
         st.subheader("Recommended Movies:")
         for movie in recommendations:
-            st.write("👉", movie)
+            st.write( movie)
     else:
         st.error("Movie not found!")
