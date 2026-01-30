@@ -1,0 +1,30 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+*.env
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache and logs
+.streamlit/
+*.log
+
+# Dataset (optional: include if dataset is large)
+movies.csv
+
+# Others
+*.py~ 
+
+#virtual env
+venv/
